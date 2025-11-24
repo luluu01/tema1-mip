@@ -1,0 +1,51 @@
+{
+  "Aperitive": [
+    {
+      "gramaj": 120,
+      "vegetarian": true,
+      "nume": "Bruschetta",
+      "pret": 18.0
+    }
+  ],
+  "Fel Principal": [
+    {
+      "gramaj": 450,
+      "vegetarian": true,
+      "nume": "Pizza Margherita",
+      "pret": 45.0
+    },
+    {
+      "gramaj": 400,
+      "vegetarian": false,
+      "nume": "Paste Carbonara",
+      "pret": 52.5
+    }
+  ],
+  "Desert": [
+    {
+      "gramaj": 150,
+      "vegetarian": true,
+      "nume": "Tiramisu",
+      "pret": 20.0
+    }
+  ],
+  "Băuturi Răcoritoare": [
+    {
+      "volum": 400,
+      "nume": "Limonada",
+      "pret": 15.0
+    },
+    {
+      "volum": 500,
+      "nume": "Apa Plata",
+      "pret": 8.0
+    }
+  ],
+  "Băuturi Alcoolice": [
+    {
+      "volum": 200,
+      "nume": "Vin Rosu",
+      "pret": 28.0
+    }
+  ]
+}
